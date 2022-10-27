@@ -39,12 +39,25 @@ Ir a la [web de Rust](https://www.rust-lang.org/tools/install).
 Darle clic al instalador que necesitemos, en mi caso de 64 bits.
 Esto abrirá una interfaz muy sencilla que instalará Rust.
 Ya podemos seguir el curso sin problemas. ✅
-Para la siguiente opción es aún más fácil todavía, es muy parecido a lo que vimos en la clase anterior:
 
+#Lo que sigue es otra opcion solo como referencia es mejor utilizar linux. Pero ahi lo tienen si quieren explorar un poco mas.
+Para la siguiente opción es aún más fácil todavía, es muy parecido a lo que vimos en la clase anterior:
 Asegurarse de [tener instalado WSL](https://docs.microsoft.com/en-us/windows/wsl/install).
 Ejecutar en una consola WSL el siguiente comando:
 curl --proto '=https' --tlsv1.2 -sSf [https://sh.rustup.rs](https://sh.rustup.rs/) | sh
 Cualquiera de las dos partes nos ayudará a continuar con el curso, la diferencia es únicamente nuestra preferencia personal, yo elegiría WSL. Sin embargo, es únicamente mi opinión.
+
+# HOLA MUNDO CON RUST
+En la terminal cmd en windows
+se posicionan en una carpeta *** rust *** y creamos el primer proyecto hola mundo.
+
+
+```
+cargo new HolaMundo
+code .
+```
+
+Ya tienen levantado el Visual Studio Code con la carpeta holamundo y dentro otra carpeta src con el archivo Cargo.toml
 
 
 
