@@ -232,7 +232,24 @@ Lo importante aquí es la línea let edad_int: u8 = edad.trim().parse().unwrap()
 
 Hasta aquí, ya sabes declarar varios tipos de variables, recibir y mostrar datos por consola. Juega con estas herramientas creando un formulario para que el usuario ingrese valores por consola y pueda manipularlos antes de mostrarlos por la terminal.
 
-Contribución creada por: Kevin Fiorentino.
+## Nombre y Edad ingresados por el usuario
+```
+fn main() {
+    println!("Ingrese su nombre y edad por favor:");
+    let mut nombre: String = String::new();
+    std::io::stdin().read_line(&mut nombre).unwrap();
+    nombre = nombre.trim().to_string();
+
+    //print!("Ingrese su edad: ");
+
+    let mut edad : String = String:: new();
+    std::io::stdin().read_line(&mut edad).unwrap();
+
+    println!("Bienvenido o bienvenida: {}  de {} años", nombre, edad);
+}
+```
+
+
 
 
 
