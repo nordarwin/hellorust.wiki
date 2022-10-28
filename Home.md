@@ -248,8 +248,42 @@ fn main() {
     println!("Bienvenido o bienvenida: {}  de {} años", nombre, edad);
 }
 ```
+## algunos cambios
+```
+fn main() {
+    println!("Ingrese su nombre y edad por favor:");
+    let mut nombre: String = String::new();
+    std::io::stdin().read_line(&mut nombre).unwrap();
+    nombre = nombre.trim().to_string();
 
+    println!("\n Ingrese su edad: ");
 
+    let mut edad : String = String:: new();
+    std::io::stdin().read_line(&mut edad).unwrap();
+
+    let _edad_int : u8 = edad.trim().parse().unwrap();
+
+    println!("Bienvenido o bienvenida: {}  de {} años", nombre, edad);
+}
+```
+## Ingrese tu nombre  y pais
+
+```
+fn main() {
+
+    println!("Por favor ingresa tu nombre: ");
+    let mut nombre: String = String::new();
+    std::io::stdin().read_line(&mut nombre).unwrap();
+    nombre = nombre.trim().to_string();
+
+    println!("Por favor ingresa tu pais: ");
+    let mut pais: String = String::new();
+    std::io::stdin().read_line(&mut pais).unwrap();
+    pais = pais.trim().to_string();
+
+    println!("Bienvenido o bienvenida: {}  de {} años", nombre, pais);
+}
+```
 
 
 
@@ -283,11 +317,52 @@ fn main() {
 }
 ```
 
+```
+fn main(){
+println!("Por favor introduce tu edad: ");
+let mut edad : String = String::new();
+std::io::stdin().read_line(&mut edad).unwrap();
+
+let edad_int : u8 = edad.trim().parse().unwrap();
+
+if edad_int >= 18 {
+	println!("Puedes entrar a la Discoteca");
+} else {
+	println!("Eres menor de edad")
+}
+
+println!("Tienes {} años", edad_int);
+}
+
+```
+##  Otro ejemplo de condicionales
+
+```
+fn main(){
+println!("Por favor introduce tu edad: ");
+let mut edad : String = String::new();
+std::io::stdin().read_line(&mut edad).unwrap();
+
+let edad_int : u8 = edad.trim().parse().unwrap();
+
+if edad_int >= 18 && edad_int != 30 {
+	println!("Puedes entrar a la Discoteca");
+} else if edad_int == 30 {
+	println!("No admitimos personas de 30 años")
+}
+else {
+	println!("Eres menor de edad todavia");
+}
+
+println!("Tienes {} años", edad_int);
+}
+
+```
+
 
 # XXXxxxx
 ```
 ```
-
 # XXXxxxx
 ```
 ```
