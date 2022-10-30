@@ -70,3 +70,13 @@ Algunas dependencias interesantes:
 [Generar números aleatorios](https://crates.io/crates/rand)
 Recuerda [agregar la dependencia](https://platzi.com/clases/3077-rust-basico/48990-cargo-dependencias/) en el archivo Cargo.toml para su posterior descarga e importarla con use.
 
+````
+use regex::Regex;
+
+fn main() {
+    // ...
+}
+````
+
+
+
