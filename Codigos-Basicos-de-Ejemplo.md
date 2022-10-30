@@ -1,3 +1,10 @@
+# Ten presente estos comandos en rust
+## *** cargo build ***
+## *** cargo test ***
+## *** cargo run ***
+## *** tree . ***
+
+
 ### code 0001
 ```
 fn main() {
