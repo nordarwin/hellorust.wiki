@@ -55,3 +55,18 @@ let suma = izquierda + derecha; Guardamos la suma en una nueva variable, de nuev
 println!("Resultado: {}", suma); Mostramos el resultado y el código se repite, para salir podemos presionar “CTRL + C”
 Esto es solo el principio, en las próximas semanas estaré subiendo mas contenido sobre Rust. Ahora el reto para ti, cambia el código para que soporte restas, estoy seguro que puedes hacerlo, ¡comparte tu respuesta en la caja de comentarios!
 
+
+***
+# BASICOS PARA HACER APLICACIONES
+Es momento de desarrollar tu primera gran aplicación en Rust. Eres libre de idear y programar una aplicación de consola como una calculadora o un calendario. Para esto, ten presenta algunos consejos:
+
+Utilización de dependencias en Rust
+Explora la [gran cantidad de dependencias](https://crates.io/) que tiene Rust en su repositorio para encontrar las que necesites para tu app.
+
+Algunas dependencias interesantes:
+
+[Expresiones regulares](https://crates.io/crates/regex)
+[Manejo de fechas](https://crates.io/crates/date)
+[Generar números aleatorios](https://crates.io/crates/rand)
+Recuerda [agregar la dependencia](https://platzi.com/clases/3077-rust-basico/48990-cargo-dependencias/) en el archivo Cargo.toml para su posterior descarga e importarla con use.
+
