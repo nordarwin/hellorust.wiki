@@ -78,5 +78,50 @@ fn main() {
 }
 ````
 
+Cada dependencia tiene su propia documentación para que sepas cómo utilizarla.
+
+## Conversiones de datos en Rust
+Veamos algunas formas de convertir datos en Rust que te servirá de ahora en adelante.
+
+String a entero
+Hay varias formas de declarar una variable del tipo String:
+
+````
+let nombre = "123".to_string();
+
+let nombre: String = "123".to_string();
+
+let nombre = String::from("123");
+
+let mut nombre: String = String::new();
+nombre = "123".to_string();
+````
+Conviértelo a número entero con parse(), pero teniendo en cuenta de borrar los espacios en blanco con trim() para evitar inconvenientes y capturar los errores con unwrap().
+````
+let number: i32 = nombre.trim().parse().unwrap();
+println!("{}", number+1);
+````
+#String vs. &str
+Recuerda que el tipo de dato String permite manipular una cadena de texto, mientras que el tipo de dato &str contiene la referencia a un String, pero solo contiene su valor.
+Cuando le asignas a una variable un valor con dobles comillas "", las mismas crean un &str, por esto utilizamos to_string() para que retorne el tipo de dato en formato String y poder manipularlo. Y por este mismo motivo necesitas un String para hacer un .trim().parse() y convertir la variable al tipo entero.
+
+Para convertir un String a &str, solo agrega el & (Ampersand) delante del nombre de la variable o con as_str().
+
+````
+let nombre: String = "123".to_string();
+let nombre_plano: &str = &nombre;
+
+let nombre: String = "123".to_string();
+let nombre_plano: &str = nombre.as_str();
+````
+
+Muchas formas de hacer lo mismo ¿No te parece?
+
+TIP: Por convencion, en Rust, todas las variables y nombres de funciones que declares utilizan snackcase, o sea, un _ para separar las palabras. EJ: my_variable o my_function.
+
+ 
+Rust posee una curva de aprendizaje algo más compleja cuando se trata de tipos de datos y conversiones. Como siempre, la práctica hará que puedas comprender cuándo utilizar cada tipo y ser más veloz resolviendo problemas.
+
+
 
 
