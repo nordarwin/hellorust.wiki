@@ -12,6 +12,7 @@
 # Cargo y  Dependencias
 
 ```
+use regex::Regex;
 fn main() {
     let re = Regex::new(r"(\d+)\s?\+\s?(\d+)").unwrap();
 
